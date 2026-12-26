@@ -1,4 +1,3 @@
-
 # ୨୧ Francesca's little corner
 
 <p align="center">
@@ -6,13 +5,17 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=18&duration=3000&pause=1000&color=B58ABF&center=true&vCenter=true&width=500&lines=just+a+girl+who+loves+building+things+%E2%9C%BF;learning%2C+creating%2C+and+experimenting;somewhere+between+logic+and+imagination" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Quicksand&weight=500&size=18&duration=3000&pause=1000&color=B58ABF&center=true&vCenter=true&width=500&lines=learning%2C+creating%2C+and+experimenting;somewhere+between+logic+and+imagination" alt="Typing SVG" />
 </p>
 
 <p align="center">
   <i>「小さな一歩が、大きな夢につながる。」</i>
   <br/>
   <sub>Small steps lead to big dreams.</sub>
+</p>
+
+<p align="center">
+  <sub>୨୧ This is a pseudonymous account of <b>Christy Dominic Cyril</b> (<a href="https://github.com/callmekriztal">@callmekriztal</a>)</sub>
 </p>
 
 ---
@@ -55,7 +58,5 @@ status: perpetually learning ♡
 ---
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&color=0:F8DCEB,100:DCCBFA&height=100&section=footer" width="100%" />
-  <br/>
-  <sub>made with a little curiosity and a lot of coffee ♡</sub>
+  <sub>Note: This profile is a pseudonymous creative account maintained by <b>Christy Dominic Cyril</b> (<a href="https://github.com/callmekriztal">@callmekriztal</a>).</sub>
 </p>
