@@ -53,8 +53,6 @@ status: always becoming ♡
 
 ### ♡ Little milestones
 
-### ♡ Little milestones
-
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=francescaClementine&show_icons=true&hide_border=true&bg_color=FFF8FB&title_color=B77E9D&icon_color=D9A6BE&text_color=806F7D&rank_icon=github" height="165" />
   <img src="https://streak-stats.demolab.com/?user=francescaClementine&hide_border=true&background=FFF8FB&ring=C18EAD&fire=D9A6BE&currStreakLabel=B77E9D&sideLabels=806F7D&dates=A995A6" height="165" />
